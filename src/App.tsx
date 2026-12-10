@@ -4,29 +4,33 @@ function App() {
       id: 1,
       title: "Supervisor",
       desc: "Monitors activity to identify project roadblocks",
-      image:"../images/icon-supervisor.svg",
-      alt:"supervisor"
+      image: "../images/icon-supervisor.svg",
+      alt: "supervisor",
+      borderColor: "border-t-cyan",
     },
     {
       id: 2,
-      name: "Team Builder",
+      title: "Team Builder",
       desc: "Scans our talent network to create the optimal team for your project",
-      image:"../images/icon-team-builder.svg",
-      alt:"team builder"
+      image: "../images/icon-team-builder.svg",
+      alt: "team builder",
+      borderColor: "border-t-red",
     },
     {
       id: 3,
-      name: "Karma",
+      title: "Karma",
       desc: " Regularly evaluates our talent to ensure quality",
-      image:"../images/icon-karma.svg",
-      alt:"karma"
+      image: "../images/icon-karma.svg",
+      alt: "karma",
+      borderColor: "border-t-orange",
     },
     {
       id: 4,
-      name: "Calculator",
+      title: "Calculator",
       desc: "Uses data from past projects to provide better delivery estimates",
-      image:"../images/icon-calculator.svg",
-      alt:"calculator"
+      image: "../images/icon-calculator.svg",
+      alt: "calculator",
+      borderColor: "border-t-blue",
     },
   ];
 
@@ -44,50 +48,21 @@ function App() {
           </p>
         </header>
 
-        <div className="space-y-4.5 mt-18">
-            <section className="supervisor text-left bg-white border-t-4 border-t-cyan p-4 rounded-md shadow-lg px-10.5">
-              <h2 className="font-semibold text-xl">Supervisor</h2>
-              <p className="text-sm  max-w-[30ch]">
-                Monitors activity to identify project  roadblocks
-              </p>
-              <span className="flex justify-end pt-10 pb-4">
-                <img src="../images/icon-supervisor.svg" alt="icon supervisor" />
+        <div className="space-y-4.5 mt-18 flex items-center  flex-col">
+          {cardInfo.map((card) => (
+            <section
+              className={`supervisor text-left bg-white border-t-4  px-8 pt-6 rounded-md shadow-lg ${card.borderColor} `}
+              key={card.id}
+            >
+              <h2 className="font-semibold text-xl">{card.title}</h2>
+              <p className="text-sm  max-w-[30ch]">{card.desc}</p>
+              <span className="flex justify-end pt-10 pb-8">
+                <img src={card.image} alt="icon supervisor" />
               </span>
             </section>
+          ))}
 
-          <section className="teambuilder text-left bg-white border-t-4 border-t-red p-4 rounded-md shadow-lg px-10.5">
-            <h2 className="font-semibold text-xl">Team Builder</h2>
-            <p className="text-sm">
-              Scans our talent network to create the optimal team for your
-              project
-            </p>
-            <span className="flex justify-end pt-10 pb-4 rounded-md">
-              <img
-                src="../images/icon-team-builder.svg"
-                alt="icon supervisor"
-              />
-            </span>
-          </section>
-
-          <section className="karma text-left bg-white border-t-4 border-t-orange p-4 rounded-md shadow-lg px-10.5">
-            <h2 className="font-semibold">Karma</h2>
-            <p className="text-sm">
-              Regularly evaluates our talent to  ensure quality
-            </p>
-            <span className="flex justify-end pt-10 pb-4">
-              <img src="../images/icon-karma.svg" alt="icon supervisor" />
-            </span>
-          </section>
-
-          <section className="calculator text-left bg-white border-t-4 border-t-blue p-4 rounded-md shadow-lg px-10.5">
-            <h2 className="font-semibold">Calculator</h2>
-            <p className="text-sm">
-              Uses data from past projects to provide better delivery estimates
-            </p>
-            <span className="flex justify-end pt-10 pb-4">
-              <img src="../images/icon-calculator.svg" alt="icon supervisor" />
-            </span>
-          </section>
+          
         </div>
       </div>
     </>
