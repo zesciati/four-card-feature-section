@@ -7,6 +7,8 @@ function App() {
       image: "../images/icon-supervisor.svg",
       alt: "supervisor",
       borderColor: "border-t-cyan",
+      mdRowStart: "md:row-start-2",
+      mdRowEnd: "md:row-end-3",
     },
     {
       id: 2,
@@ -15,6 +17,9 @@ function App() {
       image: "../images/icon-team-builder.svg",
       alt: "team builder",
       borderColor: "border-t-red",
+      mdRowStart: "md:row-start-1",
+      mdRowEnd: "md:row-end-3",
+      mdColStart: "md:col-start-2",
     },
     {
       id: 3,
@@ -23,6 +28,9 @@ function App() {
       image: "../images/icon-karma.svg",
       alt: "karma",
       borderColor: "border-t-orange",
+      mdRowStart: "md:row-start-2",
+      mdRowEnd: "md:row-end-4",
+      mdColStart: "md:col-start-2",
     },
     {
       id: 4,
@@ -31,27 +39,30 @@ function App() {
       image: "../images/icon-calculator.svg",
       alt: "calculator",
       borderColor: "border-t-blue",
+      mdRowStart: "md:row-start-2",
+      mdRowEnd: "md:row-end-3",
+      mdColStart: "md:col-start-3",
     },
   ];
 
   return (
     <>
-      <div className="mx-auto max-w-md text-center px-6 text-lg">
-        <header className="space-y-3">
+      <div className="mx-auto max-w-md text-center px-6 text-lg md:max-w-6xl md:mt-24 mt-10 ">
+        <header className="space-y-3 ">
           <h1 className="text-2xl">
             Reliable, efficient delivery <br />
             <span className="font-bold">Powered by Technology</span>
           </h1>
-          <p className="leading-6">
+          <p className="leading-6 max-w-[35ch] mx-auto md:max-w-[58ch]">
             Our Artificial Intelligence powered tools use millions of project
             data points to ensure that your project is successful
           </p>
         </header>
 
-        <div className="space-y-4.5 mt-18 flex items-center  flex-col">
+        <div className="space-y-4.5 mt-18 flex items-center flex-col md:grid md:grid-cols-3 md:grid-rows-3 md:gap-4 md:mt-0">
           {cardInfo.map((card) => (
             <section
-              className={`supervisor text-left bg-white border-t-4  px-8 pt-6 rounded-md shadow-lg ${card.borderColor} `}
+              className={`supervisor text-left bg-white border-t-4  px-8 pt-6 rounded-md shadow-lg ${card.borderColor} ${card.mdRowStart} ${card.mdRowEnd} ${card.mdColStart}`}
               key={card.id}
             >
               <h2 className="font-semibold text-xl">{card.title}</h2>
@@ -61,8 +72,6 @@ function App() {
               </span>
             </section>
           ))}
-
-          
         </div>
       </div>
     </>
