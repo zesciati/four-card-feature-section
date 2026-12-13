@@ -47,13 +47,13 @@ function App() {
 
   return (
     <>
-      <div className="mx-auto max-w-md text-center px-6 text-lg md:max-w-6xl md:mt-24 mt-10 ">
+      <div className="mx-auto max-w-md text-center px-6 text-lg md:max-w-6xl md:mt-24 mt-10 font-poppins">
         <header className="space-y-3 ">
-          <h1 className="text-2xl">
-            Reliable, efficient delivery <br />
-            <span className="font-bold">Powered by Technology</span>
+          <h1 className="text-2xl md:text-[2.6rem]">
+            <span className="font-extralight text-grey-400">Reliable, efficient delivery</span> <br />
+            <span className="font-bold text-grey-500">Powered by Technology</span>
           </h1>
-          <p className="leading-6 max-w-[35ch] mx-auto md:max-w-[58ch]">
+          <p className="leading-6 max-w-[35ch] mx-auto md:max-w-[58ch] text-grey-400">
             Our Artificial Intelligence powered tools use millions of project
             data points to ensure that your project is successful
           </p>
@@ -65,8 +65,8 @@ function App() {
               className={`supervisor text-left bg-white border-t-4  px-8 pt-6 rounded-md shadow-lg ${card.borderColor} ${card.mdRowStart} ${card.mdRowEnd} ${card.mdColStart}`}
               key={card.id}
             >
-              <h2 className="font-semibold text-xl">{card.title}</h2>
-              <p className="text-sm  max-w-[30ch]">{card.desc}</p>
+              <h2 className="font-semibold text-xl text-grey-500">{card.title}</h2>
+              <p className="text-sm  max-w-[30ch] text-grey-400">{card.desc}</p>
               <span className="flex justify-end pt-10 pb-8">
                 <img src={card.image} alt="icon supervisor" />
               </span>
