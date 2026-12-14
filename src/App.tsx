@@ -4,7 +4,7 @@ function App() {
       id: 1,
       title: "Supervisor",
       desc: "Monitors activity to identify project roadblocks",
-      image: "../public/images/icon-supervisor.svg",
+      image: "../images/icon-supervisor.svg",
       alt: "supervisor",
       borderColor: "border-t-cyan",
       mdRowStart: "md:row-start-2",
